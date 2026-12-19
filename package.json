@@ -1,0 +1,33 @@
+{
+  "name": "glazewright-cone-chart",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Glazewright Cone Chart — glaze recipe batching, cone reference temperatures and test-tile swatches for studio potters.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "seed": "node scripts/verify-seed.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource/abril-fatface": "5.3.1",
+    "@fontsource/lora": "5.3.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "7.18.5"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@vitejs/plugin-react": "6.3.1",
+    "jsdom": "31.3.0",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
+  }
+}
