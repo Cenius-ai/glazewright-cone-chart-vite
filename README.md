@@ -76,7 +76,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-The repository contains 52 files of Vite source, organised under `public/`, `scripts/`, `src/`, `tests/`. Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
+The repository contains 41 files of Vite source, organised under `public/`, `scripts/`, `src/`, `tests/`. Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
